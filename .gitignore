@@ -1,0 +1,45 @@
+# Build output
+bin/
+obj/
+artifacts/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio and IDE files
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Test and coverage output
+TestResults/
+coverage/
+
+# Local databases and app data
+*.db
+*.db3
+*.sqlite
+*.sqlite3
+
+# Signing credentials and provisioning profiles
+*.pfx
+*.p12
+*.key
+*.keystore
+*.jks
+*.mobileprovision
+*.provisionprofile
+
+# Packaged application output
+*.apk
+*.aab
+*.ipa
+*.appx
+*.msix
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
